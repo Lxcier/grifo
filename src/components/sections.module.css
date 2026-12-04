@@ -1,0 +1,479 @@
+/* ---------- Herói ---------- */
+.hero {
+  position: relative;
+  background: var(--grifo);
+  color: var(--gelo);
+  overflow: hidden;
+  padding: clamp(5rem, 8vw, 7rem) clamp(1.25rem, 5vw, 4rem) clamp(3rem, 6vw, 5rem);
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.heroTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.heroNav {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.heroNav a {
+  color: var(--escama);
+  text-decoration: none;
+}
+
+.heroNav a:hover {
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .heroNav {
+    display: none;
+  }
+}
+
+.heroTitle {
+  font-size: clamp(2.9rem, 8vw, 5.6rem);
+  max-width: 13ch;
+}
+
+.heroTitle em {
+  font-style: normal;
+  color: var(--faixa);
+}
+
+.heroSub {
+  margin-top: 1.25rem;
+  max-width: 52ch;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  color: var(--escama);
+}
+
+.heroCtas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.9rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btnPrimary {
+  background: var(--faixa);
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background: #2a6390;
+}
+
+.btnGhost {
+  border-color: rgba(242, 243, 241, 0.4);
+  color: var(--gelo);
+}
+
+.btnGhost:hover {
+  border-color: var(--gelo);
+}
+
+.priceChip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid rgba(242, 243, 241, 0.25);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: var(--escama);
+}
+
+.priceChip strong {
+  color: #fff;
+  font-size: 1.15rem;
+}
+
+.heroFigure {
+  position: relative;
+  z-index: 1;
+  max-width: 72rem;
+  margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  border: 1px solid rgba(242, 243, 241, 0.18);
+}
+
+.heroFigure img {
+  width: 100%;
+  height: auto;
+}
+
+.heroFigure figcaption {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(16, 21, 27, 0.75);
+  color: var(--gelo);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.stripe {
+  height: 6px;
+  background: var(--faixa);
+}
+
+/* ---------- História ---------- */
+.story {
+  background: var(--gelo);
+}
+
+.tigerStrip {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+}
+
+.tigerStrip img {
+  width: 100%;
+  height: auto;
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+@media (max-width: 760px) {
+  .storyGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.storyTitle {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+}
+
+.storyText {
+  display: grid;
+  gap: 1rem;
+  font-size: 1.05rem;
+  color: #2a333d;
+}
+
+.storyText strong {
+  color: var(--grifo);
+}
+
+.logoRule {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--escama);
+  border-radius: 1rem;
+  background: #fff;
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.logoRule p {
+  font-size: 0.95rem;
+  color: #2a333d;
+}
+
+/* ---------- Tecnologia ---------- */
+.tech {
+  background: var(--grifo);
+  color: var(--gelo);
+}
+
+.techTitle {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  max-width: 18ch;
+}
+
+.techLead {
+  margin-top: 1rem;
+  max-width: 58ch;
+  color: var(--escama);
+  font-size: 1.05rem;
+}
+
+.specGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: clamp(2rem, 5vw, 3rem);
+}
+
+@media (max-width: 860px) {
+  .specGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .specGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.specCard {
+  border: 1px solid rgba(242, 243, 241, 0.16);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  background: rgba(242, 243, 241, 0.04);
+}
+
+.specCard h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+}
+
+.specCard h3 span {
+  color: var(--faixa);
+}
+
+.specCard p {
+  color: var(--escama);
+  font-size: 0.95rem;
+}
+
+.specCard .num {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #8fb8d4;
+  margin-bottom: 0.75rem;
+}
+
+.noList {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: rgba(47, 111, 158, 0.16);
+  border: 1px solid rgba(47, 111, 158, 0.45);
+}
+
+.noList h3 {
+  margin-bottom: 0.5rem;
+}
+
+.noList p {
+  color: var(--escama);
+}
+
+/* ---------- Galeria / uso ---------- */
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: clamp(2rem, 5vw, 3rem);
+}
+
+@media (max-width: 860px) {
+  .galleryGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.shot {
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--escama);
+}
+
+.shot img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.shot figcaption {
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.shot figcaption h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
+}
+
+.shot figcaption p {
+  font-size: 0.92rem;
+  color: #4a5560;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+}
+
+.sectionLead {
+  margin-top: 1rem;
+  max-width: 58ch;
+  color: #4a5560;
+  font-size: 1.05rem;
+}
+
+/* ---------- Preço ---------- */
+.price {
+  background: var(--gelo);
+  text-align: center;
+}
+
+.priceCard {
+  max-width: 46rem;
+  margin: clamp(2rem, 5vw, 3rem) auto 0;
+  padding: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 5vw, 3rem);
+  background: #fff;
+  border: 1px solid var(--escama);
+  border-radius: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.priceCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: var(--faixa);
+}
+
+.priceValue {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: clamp(3rem, 9vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.priceInstallments {
+  margin-top: 0.75rem;
+  font-size: 1.1rem;
+  color: #4a5560;
+}
+
+.priceNote {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #6b7680;
+}
+
+.notifyForm {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 26rem;
+  margin: 1.75rem auto 0;
+}
+
+.notifyForm input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.9rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--escama);
+  font: inherit;
+  font-size: 0.95rem;
+  background: var(--gelo);
+  color: var(--grifo);
+}
+
+.notifyForm input:focus {
+  outline: 2px solid var(--faixa);
+  outline-offset: 2px;
+}
+
+.notifyOk {
+  margin-top: 1.75rem;
+  font-weight: 700;
+  color: var(--faixa);
+}
+
+.specsLine {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #6b7680;
+}
+
+/* ---------- Rodapé ---------- */
+.footer {
+  background: var(--grifo);
+  color: var(--escama);
+  padding: clamp(3rem, 6vw, 4.5rem) clamp(1.25rem, 5vw, 4rem) 2rem;
+}
+
+.footerInner {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footerBrand p {
+  margin-top: 1rem;
+  max-width: 34ch;
+  font-size: 0.95rem;
+}
+
+.footerLinks {
+  display: grid;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.footerLinks a {
+  color: var(--gelo);
+  text-decoration: none;
+}
+
+.footerLinks a:hover {
+  text-decoration: underline;
+}
+
+.footerBottom {
+  max-width: 72rem;
+  margin: 2.5rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(242, 243, 241, 0.15);
+  font-size: 0.82rem;
+  color: #8a949e;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  justify-content: space-between;
+}
